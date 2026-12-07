@@ -24,7 +24,7 @@
             "targetcoordinates": {
                 "type": "equatorial",
                 "alpha": "05:34:34.57",
-                "delta": "+22:00:53.4",
+                "delta": "+22:01:03",
                 "equinox": "2000"
             },
             "command": "tequilatrackinggridvisit 1 1 1 300 0as 0-64-128",
