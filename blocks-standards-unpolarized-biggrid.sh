@@ -77,24 +77,6 @@ do
   "persistent": "false"
 }
 EOF2
-  done
 done
 
 exit
-
-# This visit is for measuring the relative efficiency of TEQUILA and DDRAGO.
-#
-# ,
-#     {
-#       "identifier": "1",
-#       "name": "standard - unpolarized",
-#       "targetcoordinates": {
-#         "type"   : "equatorial",
-#         "alpha"  : "$alpha",
-#         "delta"  : "$delta",
-#         "equinox": "2000"
-#       },
-#       "command": "gridvisit 1 1 1 5 r/z",
-#       "estimatedduration": "2m"
-#     }
-  
