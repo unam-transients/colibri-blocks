@@ -1,9 +1,8 @@
 #!/bin/sh
 
-rm -f 0021-*.json
-
 if test "$1" = "clean"
 then
+  rm -f 0021-standard-unpolarized-*.json
   exit
 fi
 echo '

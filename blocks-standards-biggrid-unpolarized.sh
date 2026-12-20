@@ -1,9 +1,9 @@
 #!/bin/sh
 
-rm -f 0021-*.json
 
 if test "$1" = "clean"
 then
+  rm -f 0021-standard-biggrid-unpolarized-*.json
   exit
 fi
 echo '
@@ -44,7 +44,7 @@ echo '
 34 L_115_420        23:42:36.48 +01:05:58.8 11.05
 ' | sed '/^$/d;/^#/d' | while read blockid name alpha delta G
 do
-  cat <<EOF2 >0021-standard-unpolarized-biggrid-$blockid.json
+  cat <<EOF2 >0021-standard-biggrid-unpolarized-$blockid.json
 {
   "project": {
     "identifier": "0021",
