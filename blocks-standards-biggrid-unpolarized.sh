@@ -62,7 +62,7 @@ do
         "delta"  : "$delta",
         "equinox": "2000"
       },
-      "command": "tequilatrackingbiggridvisit 1 5 2 10 5am",
+      "command": "tequilatrackingbiggridvisit 1 6 2 10 5am",
       "estimatedduration": "15m"
     }
   ],
