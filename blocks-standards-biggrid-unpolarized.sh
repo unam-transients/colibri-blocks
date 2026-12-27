@@ -70,7 +70,7 @@ do
     "maxskybrightness": "nauticaltwilight",
     "minzenithdistance": "10d",
     "minmoondistance": "15d",
-    "minha": "0h",
+    "maxha": "0h",
     "maxzenithdistance": "60d"
   },
   "priority": "10",
